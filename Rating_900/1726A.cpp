@@ -10,12 +10,10 @@ int main(){
         int maxind = 0;
         vector<int>a(n);
         for(int i = 0; i < n; i++){
-            int x;
-            cin>>x;
             cin>>a[i];
-            if(maxel <= x){
+            if(maxel <= a[i]){
                 maxind = i;
-                maxel = x;
+                maxel = a[i];
             }
         }
         int min_element = INT_MAX;

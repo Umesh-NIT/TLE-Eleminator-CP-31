@@ -4,9 +4,10 @@ int main(){
     int t;
     cin>>t;
     while(t--){
-        int n;
+        long long n;
         cin>>n;
-        if((n - 1) % 3 == 0 || (n + 1) % 3 == 0)cout<<"First"<<endl;
-        else cout<<"Second"<<endl;
+        long long i = 1; 
+        while(n % i == 0)i++;
+        cout<<i - 1<<'\n';
     }
 }
