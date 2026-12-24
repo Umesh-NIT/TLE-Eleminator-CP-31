@@ -1,0 +1,9 @@
+Using built-in specs.
+COLLECT_GCC=C:\msys64\ucrt64\bin\g++.exe
+Target: x86_64-w64-mingw32
+Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,c++,ada,fortran,lto,objc,obj-c++,jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev8, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 16.2.0 (Rev8, Built by MSYS2 project) 
+COLLECT_GCC_OPTIONS='-std=c++17' '-v' '-c' '-o' 'input_test.o' '-shared-libgcc' '-mtune=generic' '-march=nocona'
+ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT input_test.cpp -quiet -dumpbase input_test.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -std=c++17 -version -o C:\Users\ASUS\AppData\Local\Temp\ccq6RwFG.s
